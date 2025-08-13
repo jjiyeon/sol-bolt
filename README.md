@@ -23,9 +23,9 @@ Then scroll down in Basic Info and click **Generate Token and Scopes** with both
 ### 1. Setup environment variables
 
 ```zsh
-# Replace with your bot and app token
-export SLACK_BOT_TOKEN=<your-bot-token> # from the OAuth section
-export SLACK_APP_TOKEN=<your-app-level-token> # from the Basic Info App Token Section
+# Replace with your bot and app token (these are placeholder values, not real tokens)
+export SLACK_BOT_TOKEN="xoxb-your-bot-token-here" # from the OAuth section
+export SLACK_APP_TOKEN="xapp-your-app-token-here" # from the Basic Info App Token Section
 ```
 
 ### 2. Setup your local project
